@@ -1,0 +1,35 @@
+
+const FoodData = [
+  { name: "Apple", category: "Fruit", emoji: "🍎", calories: 52, protein: 0.3, fiber: 2.4, vitamin: "Vitamin C", benefit: "Supports digestion" },
+  { name: "Banana", category: "Fruit", emoji: "🍌", calories: 89, protein: 1.1, fiber: 2.6, vitamin: "Vitamin B6", benefit: "Provides energy" },
+  { name: "Orange", category: "Fruit", emoji: "🍊", calories: 47, protein: 0.9, fiber: 2.4, vitamin: "Vitamin C", benefit: "Supports immunity" },
+  { name: "Mango", category: "Fruit", emoji: "🥭", calories: 60, protein: 0.8, fiber: 1.6, vitamin: "Vitamin A", benefit: "Supports vision" },
+  { name: "Grapes", category: "Fruit", emoji: "🍇", calories: 69, protein: 0.7, fiber: 0.9, vitamin: "Vitamin K", benefit: "Contains antioxidants" },
+  { name: "Papaya", category: "Fruit", emoji: "🍈", calories: 43, protein: 0.5, fiber: 1.7, vitamin: "Vitamin C", benefit: "Supports digestion" },
+  { name: "Watermelon", category: "Fruit", emoji: "🍉", calories: 30, protein: 0.6, fiber: 0.4, vitamin: "Vitamin A", benefit: "Helps hydration" },
+  { name: "Pineapple", category: "Fruit", emoji: "🍍", calories: 50, protein: 0.5, fiber: 1.4, vitamin: "Vitamin C", benefit: "Supports digestion" },
+  { name: "Strawberry", category: "Fruit", emoji: "🍓", calories: 32, protein: 0.7, fiber: 2, vitamin: "Vitamin C", benefit: "Contains antioxidants" },
+  { name: "Guava", category: "Fruit", emoji: "🍐", calories: 68, protein: 2.6, fiber: 5.4, vitamin: "Vitamin C", benefit: "Supports digestion" },
+  { name: "Carrot", category: "Vegetable", emoji: "🥕", calories: 41, protein: 0.9, fiber: 2.8, vitamin: "Vitamin A", benefit: "Supports vision" },
+  { name: "Spinach", category: "Vegetable", emoji: "🥬", calories: 23, protein: 2.9, fiber: 2.2, vitamin: "Vitamin K", benefit: "Supports bones" },
+  { name: "Broccoli", category: "Vegetable", emoji: "🥦", calories: 34, protein: 2.8, fiber: 2.6, vitamin: "Vitamin C", benefit: "Supports immunity" },
+  { name: "Tomato", category: "Vegetable", emoji: "🍅", calories: 18, protein: 0.9, fiber: 1.2, vitamin: "Vitamin C", benefit: "Contains antioxidants" },
+  { name: "Potato", category: "Vegetable", emoji: "🥔", calories: 77, protein: 2, fiber: 2.2, vitamin: "Vitamin B6", benefit: "Provides energy" },
+  { name: "Pumpkin", category: "Vegetable", emoji: "🎃", calories: 26, protein: 1, fiber: 0.5, vitamin: "Vitamin A", benefit: "Supports vision" },
+  { name: "Cucumber", category: "Vegetable", emoji: "🥒", calories: 15, protein: 0.7, fiber: 0.5, vitamin: "Vitamin K", benefit: "Helps hydration" },
+  { name: "Peas", category: "Vegetable", emoji: "🟢", calories: 81, protein: 5.4, fiber: 5.7, vitamin: "Vitamin K", benefit: "Provides plant protein" },
+  { name: "Sweet Potato", category: "Vegetable", emoji: "🍠", calories: 86, protein: 1.6, fiber: 3, vitamin: "Vitamin A", benefit: "Provides energy" },
+  { name: "Beetroot", category: "Vegetable", emoji: "🫜", calories: 43, protein: 1.6, fiber: 2.8, vitamin: "Folate", benefit: "Supports healthy cells" },
+  { name: "Milk", category: "Dairy", emoji: "🥛", calories: 61, protein: 3.2, fiber: 0, vitamin: "Calcium", benefit: "Supports bones" },
+  { name: "Yogurt", category: "Dairy", emoji: "🥣", calories: 61, protein: 3.5, fiber: 0, vitamin: "Calcium", benefit: "Supports bones" },
+  { name: "Cheese", category: "Dairy", emoji: "🧀", calories: 402, protein: 25, fiber: 0, vitamin: "Calcium", benefit: "Provides protein" },
+  { name: "Egg", category: "Protein", emoji: "🥚", calories: 155, protein: 13, fiber: 0, vitamin: "Vitamin B12", benefit: "Supports growth" },
+  { name: "Chicken", category: "Protein", emoji: "🍗", calories: 165, protein: 31, fiber: 0, vitamin: "Vitamin B6", benefit: "Provides protein" },
+  { name: "Fish", category: "Protein", emoji: "🐟", calories: 206, protein: 22, fiber: 0, vitamin: "Vitamin D", benefit: "Supports brain health" },
+  { name: "Lentils", category: "Protein", emoji: "🫘", calories: 116, protein: 9, fiber: 7.9, vitamin: "Folate", benefit: "Provides plant protein" },
+  { name: "Almonds", category: "Nuts", emoji: "🌰", calories: 579, protein: 21, fiber: 12.5, vitamin: "Vitamin E", benefit: "Provides healthy fats" },
+  { name: "Rice", category: "Grains", emoji: "🍚", calories: 130, protein: 2.7, fiber: 0.4, vitamin: "Vitamin B1", benefit: "Provides energy" },
+  { name: "Oats", category: "Grains", emoji: "🥣", calories: 389, protein: 16.9, fiber: 10.6, vitamin: "Vitamin B1", benefit: "Supports digestion" }
+];
+
+export default FoodData;

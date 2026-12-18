@@ -1,0 +1,157 @@
+
+.video-studio {
+  min-height: 100vh;
+  padding: 35px;
+  background: linear-gradient(135deg, #e0f2fe, #f5f3ff, #fce7f3);
+  font-family: "Segoe UI", sans-serif;
+  text-align: center;
+  color: #26345b;
+}
+
+.video-studio h1 {
+  font-size: 36px;
+  color: #2563eb;
+}
+
+.video-studio > p {
+  color: #64748b;
+  font-size: 17px;
+}
+
+.video-controls {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin: 30px auto;
+}
+
+.video-controls input,
+.video-controls select {
+  padding: 14px;
+  border-radius: 12px;
+  border: 2px solid #c7d2fe;
+  background: white;
+  font-size: 16px;
+}
+
+.video-studio button {
+  padding: 14px 22px;
+  border: none;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #3b82f6, #8b5cf6);
+  color: white;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.video-studio button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px #a5b4fc;
+}
+
+.animated-video {
+  max-width: 850px;
+  min-height: 380px;
+  margin: 35px auto;
+  padding: 40px 20px;
+  border-radius: 25px;
+  background: linear-gradient(135deg, #38bdf8, #818cf8, #c084fc);
+  color: white;
+  box-shadow: 0 15px 35px #cbd5e1;
+  animation: videoFade 0.7s ease;
+}
+
+.video-emoji {
+  font-size: 90px;
+  animation: bounceFruit 2s infinite;
+}
+
+.animated-video h2 {
+  font-size: 32px;
+  margin-top: 20px;
+}
+
+.animated-video p {
+  font-size: 20px;
+  max-width: 650px;
+  margin: 20px auto;
+  line-height: 1.7;
+}
+
+.video-progress {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 35px;
+}
+
+.video-progress span {
+  width: 35px;
+  height: 8px;
+  border-radius: 10px;
+  background: #ffffff70;
+}
+
+.video-progress span.active {
+  background: white;
+}
+
+.video-buttons {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin: 25px auto;
+}
+
+@keyframes bounceFruit {
+  0%, 100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-20px);
+  }
+}
+
+@keyframes videoFade {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@media (max-width: 600px) {
+  .video-studio {
+    padding: 15px;
+  }
+
+  .video-studio h1 {
+    font-size: 27px;
+  }
+
+  .animated-video {
+    min-height: 300px;
+    padding: 25px 15px;
+  }
+
+  .video-emoji {
+    font-size: 65px;
+  }
+
+  .animated-video h2 {
+    font-size: 25px;
+  }
+
+  .animated-video p {
+    font-size: 17px;
+  }
+}
